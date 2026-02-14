@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "jeil-excel": {
+      "command": "uv",
+      "args": ["run", "--directory", "${CLAUDE_PLUGIN_ROOT}/servers", "jeil-excel"]
+    },
+    "jeil-cad": {
+      "command": "uv",
+      "args": ["run", "--directory", "${CLAUDE_PLUGIN_ROOT}/servers", "jeil-cad"]
+    },
+    "jeil-pdf": {
+      "command": "uv",
+      "args": ["run", "--directory", "${CLAUDE_PLUGIN_ROOT}/servers", "jeil-pdf"]
+    }
+  }
+}

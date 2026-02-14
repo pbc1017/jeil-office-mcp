@@ -1,0 +1,25 @@
+{
+  "name": "jeil-office-mcp",
+  "owner": {
+    "name": "Jeil Environment",
+    "email": "dev@jeilenv.co.kr"
+  },
+  "metadata": {
+    "description": "Construction company office automation: Excel estimates, AutoCAD drawing review, PDF tools",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "jeil-office",
+      "description": "Excel (estimates with images), AutoCAD (drawing review/edit), PDF (convert/merge) for construction office work",
+      "version": "0.1.0",
+      "author": {
+        "name": "Jeil Environment"
+      },
+      "source": "./plugins/jeil-office",
+      "category": "productivity",
+      "tags": ["construction", "excel", "autocad", "pdf", "office"],
+      "keywords": ["construction", "estimate", "drawing", "report"]
+    }
+  ]
+}

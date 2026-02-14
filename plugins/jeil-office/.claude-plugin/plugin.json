@@ -1,0 +1,11 @@
+{
+  "name": "jeil-office",
+  "version": "0.1.0",
+  "description": "Construction company office automation: Excel estimates with images, AutoCAD drawing review and editing, PDF conversion and merging",
+  "author": {
+    "name": "Jeil Environment",
+    "url": "https://github.com/pbc1017/jeil-office-mcp"
+  },
+  "license": "MIT",
+  "keywords": ["construction", "excel", "autocad", "pdf", "office", "korean"]
+}
