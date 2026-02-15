@@ -710,13 +710,19 @@ def _sheets_to_pdf_win32(wb_path: str, out_path: str, sheet_names: list[str] | N
     try:
         workbook = excel.Workbooks.Open(wb_path)
         if sheet_names:
-            sheets = [workbook.Sheets(name) for name in sheet_names]
-            for s in sheets:
-                s.Select(False)
-        # ExportAsFixedFormat: 0 = PDF
+            # First sheet must use Select(True) to replace selection,
+            # subsequent sheets use Select(False) to add to selection.
+            workbook.Sheets(sheet_names[0]).Select(True)
+            for name in sheet_names[1:]:
+                workbook.Sheets(name).Select(False)
+        # ExportAsFixedFormat: 0 = PDF, exports selected sheets (or all if none selected)
         workbook.ExportAsFixedFormat(0, out_path)
         workbook.Close(False)
-        return _ok(f"PDF exported to {out_path}", output_path=out_path)
+        return _ok(
+            f"PDF exported to {out_path}",
+            output_path=out_path,
+            sheets=sheet_names or "all",
+        )
     finally:
         excel.Quit()
 
